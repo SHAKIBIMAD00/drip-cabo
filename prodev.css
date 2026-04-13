@@ -1,0 +1,22 @@
+
+.calender{
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+  
+    row-gap: 20px;
+    column-gap: 20px;
+    align-items: center;
+    justify-content: center;
+    word-wrap: wrap ;
+
+}
+.day, .date{
+    background: grey;
+    color: aliceblue;
+    text-align: center;
+    
+      padding: 10px 12px;
+      font-size: 30px;
+      border-radius: 25px;
+      text-transform: capitalize;
+}
